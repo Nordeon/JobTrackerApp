@@ -19,8 +19,3 @@ class Application():
     def get_last_status_change(self) -> str:
         self.set_last_status_change()
         return self.last_status_change
-
-if __name__ == "__main__":
-    main = Application("Accenture", "8/10/2026")
-    code = main.get_last_status_change()
-    print(code)
